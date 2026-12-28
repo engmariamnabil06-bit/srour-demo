@@ -27,17 +27,31 @@ if(next){
 }
 
 
-// reveal on scroll
+// reveal on scroll - must never leave content hidden (Telegram/Android webviews drop IO callbacks)
 (function(){
-  var els=document.querySelectorAll('section, .layer, .card, .qa, .video-block, .sf-main > *, .sf-contact, .sf-bottom');
-  if(!('IntersectionObserver' in window)||window.matchMedia('(prefers-reduced-motion: reduce)').matches){
-    els.forEach(function(e){e.classList.add('reveal','in')}); return;
+  var SEL='section, .layer, .card, .qa, .video-block, .sf-main > *, .sf-contact, .sf-bottom';
+  var els=[].slice.call(document.querySelectorAll(SEL));
+  if(!els.length) return;
+  function show(e){e.classList.add('reveal','in')}
+  function showAll(){els.forEach(show)}
+  function inView(){
+    var h=window.innerHeight||document.documentElement.clientHeight||800;
+    els.forEach(function(e){var r=e.getBoundingClientRect(); if(r.top<h&&r.bottom>0) show(e)});
   }
+  if(window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches){showAll(); return;}
   els.forEach(function(e){e.classList.add('reveal')});
-  var io=new IntersectionObserver(function(entries){
-    entries.forEach(function(en){ if(en.isIntersecting){en.target.classList.add('in'); io.unobserve(en.target);} });
-  },{rootMargin:'0px 0px -8% 0px',threshold:0.06});
-  els.forEach(function(e){io.observe(e)});
+  if(!('IntersectionObserver' in window)){showAll(); return;}
+  var io=null;
+  try{
+    io=new IntersectionObserver(function(entries){
+      entries.forEach(function(en){ if(en.isIntersecting){show(en.target); io.unobserve(en.target);} });
+    },{rootMargin:'0px 0px -8% 0px',threshold:0.06});
+    els.forEach(function(e){io.observe(e)});
+  }catch(err){ showAll(); }
+  inView();
+  setTimeout(showAll,1200);
+  window.addEventListener('load',function(){setTimeout(inView,60); setTimeout(showAll,1200)});
+  document.addEventListener('visibilitychange',function(){ if(!document.hidden) showAll(); });
 })();
 // count-up numbers
 (function(){
