@@ -343,3 +343,7 @@ video,iframe{max-width:100%}
 @media (max-width:900px){.sf-grid{grid-template-columns:1fr;gap:clamp(34px,7vw,56px)}.sf-left{max-width:none}.sf-right{max-width:none}}
 @media (max-width:560px){.sf-face{width:62px;height:62px;border-radius:14px}.sf-id{gap:16px}.sf-nm b{font-size:20px}.sf-credit{margin-top:24px}.sf-follow{margin-top:28px}.sf-support{margin-top:30px}.sf-legal{display:block;text-align:right}.sf-legal>*{display:block;width:100%;text-align:right}.sf-top{margin-top:9px}}
 @media (prefers-reduced-motion:reduce){.sf-ico:hover{transform:none}}
+
+/* readable hover on dark contexts: outlined buttons keep a light label on a tinted fill */
+.on-dark .btn-line{color:#F7EBDC;border-color:rgba(247,235,220,.34);background:transparent}
+.on-dark .btn-line:hover{background:rgba(247,235,220,.13);border-color:rgba(247,235,220,.6);color:#F7EBDC}
