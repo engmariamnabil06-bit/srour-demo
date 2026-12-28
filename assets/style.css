@@ -355,3 +355,10 @@ video,iframe{max-width:100%}
 .sf-credit .sf-built{display:inline-block;text-decoration:none;font-size:12.5px;line-height:1.2}
 .sf-credit .sf-built span{font-size:11px}
 .sf-credit-face{width:44px;height:44px;object-fit:contain;display:block;margin-bottom:3px;vertical-align:0}
+
+/* v33: footer identity row - face crop at 60px, name optically centred */
+.sf-id{gap:16px}
+.sf-face{width:60px;height:60px;border-radius:14px}
+.sf-face img{object-fit:cover;object-position:center 22%}
+.sf-nm{align-content:center}
+@media (max-width:560px){.sf-face{width:56px;height:56px;border-radius:13px}}
