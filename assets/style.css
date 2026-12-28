@@ -313,7 +313,7 @@ video,iframe{max-width:100%}
 .sf-powered{display:inline-flex;align-items:center;gap:7px}
 .sf-powered a{display:inline-flex;align-items:center;gap:7px;color:#C4D0E2;text-decoration:none}
 .sf-powered a:hover{color:#F4DF0A}
-.sf-powered img{width:17px;height:17px;border-radius:50%}
+.sf-powered img{width:18px;height:18px;border-radius:0;flex:0 0 18px}
 .sf-built a{color:#C4D0E2;text-decoration:none}
 .sf-built a:hover{color:#F4DF0A}
 .sf-built span{font-size:11px}
