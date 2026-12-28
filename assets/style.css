@@ -446,3 +446,9 @@ h2{font-size:var(--t-h2)}
   .stats div span{margin-top:0}
   .branch .price{font-size:25px}
 }
+
+/* v35: footer identity block sits on one shared right edge - portrait rightmost, name to its left,
+   then the two credit lines right-aligned to the same edge */
+.sf-id{justify-content:flex-start}
+.sf-credit{align-items:flex-end;justify-items:end;text-align:right}
+.sf-credit .sf-powered,.sf-credit .sf-built{text-align:right}
