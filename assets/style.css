@@ -347,3 +347,11 @@ video,iframe{max-width:100%}
 /* readable hover on dark contexts: outlined buttons keep a light label on a tinted fill */
 .on-dark .btn-line{color:#F7EBDC;border-color:rgba(247,235,220,.34);background:transparent}
 .on-dark .btn-line:hover{background:rgba(247,235,220,.13);border-color:rgba(247,235,220,.6);color:#F7EBDC}
+
+/* v32: footer credit block = portrait / Edukova / Mariam Nabil Awad, vertical stack */
+.sf-credit{display:flex;flex-direction:column;align-items:flex-start;gap:9px;justify-items:start;direction:ltr;margin-top:26px;font-size:12.5px}
+.sf-credit .sf-powered{display:inline-flex;align-items:center;gap:7px;text-decoration:none;font-size:12.5px;line-height:1.2}
+.sf-credit .sf-powered img{width:18px;height:18px;border-radius:0;flex:0 0 auto}
+.sf-credit .sf-built{display:inline-block;text-decoration:none;font-size:12.5px;line-height:1.2}
+.sf-credit .sf-built span{font-size:11px}
+.sf-credit-face{width:44px;height:44px;object-fit:contain;display:block;margin-bottom:3px;vertical-align:0}
