@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>امتحان تجريبي — الجبر والاستاتيكا | أ/ أحمد سرور</title>
+<link rel="icon" href="assets/logo.png">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<div class="demo">نسخة تجريبية من <b>إديوكوفا</b> — صفحة نموذجية للأستاذ أحمد سرور، اتعملت لعرض الفكرة ولسه مش منشورة باسمه.</div>
+<header class="nav">
+  <div class="wrap nav-in">
+    <a class="brand" href="index.html"><img src="assets/logo.png" alt=""><span><b>يلا نفهم math</b><span>أ/ أحمد سرور · رياضيات الثانوية</span></span></a>
+    <nav class="nav-links">
+      <a href="index.html#branches">الفروع</a>
+      <a href="index.html#method">طريقة الشرح</a>
+      <a href="course.html">الجبر كامل</a>
+      <a href="login.html">تسجيل الدخول</a>
+    </nav>
+    <a class="btn btn-y" href="login.html">ابدأ دلوقتي</a>
+  </div>
+</header>
+
+<div class="phead">
+  <div class="wrap">
+    <div class="crumb"><a href="index.html">الرئيسية</a> ← امتحان تجريبي</div>
+    <h1>امتحان تجريبي — الجبر والاستاتيكا</h1>
+    <p>٦ أسئلة، ١٥ دقيقة، والتصحيح أول ما تسلّم. الامتحان ده نموذج لشكل الامتحان على المنصة.</p>
+  </div>
+</div>
+
+<section>
+  <div class="wrap" style="max-width:820px">
+    <div class="timer-bar">
+      <div>الوقت المتبقي</div>
+      <div class="clock" id="clock">15:00</div>
+    </div>
+
+    <form id="examForm">
+      <div class="qcard">
+        <div class="qn">السؤال ١</div>
+        <h4>مقياس العدد المركب z = 6 + 8i يساوي؟</h4>
+        <div class="opts">
+          <label class="opt"><input type="radio" name="e1" value="a"> 14</label>
+          <label class="opt"><input type="radio" name="e1" value="b"> 10</label>
+          <label class="opt"><input type="radio" name="e1" value="c"> 48</label>
+        </div>
+      </div>
+      <div class="qcard">
+        <div class="qn">السؤال ٢</div>
+        <h4>قوة 20 نيوتن بزاوية 60° مع الأفق، المركبة الأفقية تساوي؟</h4>
+        <div class="opts">
+          <label class="opt"><input type="radio" name="e2" value="a"> 10 نيوتن</label>
+          <label class="opt"><input type="radio" name="e2" value="b"> 17.3 نيوتن</label>
+          <label class="opt"><input type="radio" name="e2" value="c"> 20 نيوتن</label>
+        </div>
+      </div>
+      <div class="qcard">
+        <div class="qn">السؤال ٣</div>
+        <h4>(1 + i)² تساوي؟</h4>
+        <div class="opts">
+          <label class="opt"><input type="radio" name="e3" value="a"> 2i</label>
+          <label class="opt"><input type="radio" name="e3" value="b"> 2</label>
+          <label class="opt"><input type="radio" name="e3" value="c"> صفر</label>
+        </div>
+      </div>
+      <div class="qcard">
+        <div class="qn">السؤال ٤</div>
+        <h4>لو f(x) = x³، فإن f′(x) تساوي؟</h4>
+        <div class="opts">
+          <label class="opt"><input type="radio" name="e4" value="a"> 3x²</label>
+          <label class="opt"><input type="radio" name="e4" value="b"> x²</label>
+          <label class="opt"><input type="radio" name="e4" value="c"> 3x</label>
+        </div>
+      </div>
+      <div class="qcard">
+        <div class="qn">السؤال ٥</div>
+        <h4>∫ 2x dx تساوي؟</h4>
+        <div class="opts">
+          <label class="opt"><input type="radio" name="e5" value="a"> x² + C</label>
+          <label class="opt"><input type="radio" name="e5" value="b"> 2 + C</label>
+          <label class="opt"><input type="radio" name="e5" value="c"> 2x² + C</label>
+        </div>
+      </div>
+      <div class="qcard">
+        <div class="qn">السؤال ٦</div>
+        <h4>معادلة من الدرجة الثانية مميزها = صفر، فعدد حلولها في ℝ؟</h4>
+        <div class="opts">
+          <label class="opt"><input type="radio" name="e6" value="a"> حلان مختلفان</label>
+          <label class="opt"><input type="radio" name="e6" value="b"> حل واحد مكرر</label>
+          <label class="opt"><input type="radio" name="e6" value="c"> مفيش حلول حقيقية</label>
+        </div>
+      </div>
+
+      <div style="display:flex;gap:12px;margin-top:20px;flex-wrap:wrap">
+        <button class="btn btn-y" type="submit">سلّم الامتحان</button>
+        <a class="btn" style="background:#fff;border:1px solid var(--line)" href="index.html">ارجع للرئيسية</a>
+      </div>
+    </form>
+
+    <div class="result" id="result">
+      <div style="font-size:13px;color:#8FA0BE">نتيجتك</div>
+      <div class="score" id="score" dir="ltr" style="text-align:right">0 / 6</div>
+      <div id="review" style="margin-top:12px;font-size:14px;color:#C6D2E6;line-height:2"></div>
+      <button class="btn btn-y" style="margin-top:18px" onclick="location.reload()" type="button">أعد المحاولة</button>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap"><div class="foot-bottom" style="margin-top:0;border:0"><span>© 2026 يلا نفهم math</span><span>صفحة تجريبية من إديوكوفا · مش منشورة من الأستاذ</span></div></div>
+</footer>
+
+<script>
+var total=15*60, clock=document.getElementById('clock'), done=false;
+function tick(){
+  if(done) return;
+  var m=Math.floor(total/60), s=total%60;
+  clock.textContent=(m<10?'0':'')+m+':'+(s<10?'0':'')+s;
+  if(total<=120) clock.classList.add('warn');
+  if(total<=0){submit();return;}
+  total--; setTimeout(tick,1000);
+}
+tick();
+
+var KEY={e1:'b',e2:'a',e3:'a',e4:'a',e5:'a',e6:'b'};
+var TEXT={e1:'مقياس 6 + 8i = √(36+64) = 10',e2:'المركبة الأفقية = 20 × cos 60° = 10 نيوتن',e3:'(1+i)² = 1 + 2i + i² = 2i',e4:'مشتقة x³ = 3x²',e5:'∫2x dx = x² + C',e6:'المميز صفر ← حل واحد مكرر'};
+function submit(){
+  if(done) return; done=true;
+  var score=0, lines=[];
+  for(var k in KEY){
+    var picked=document.querySelector('input[name="'+k+'"]:checked');
+    var ok=picked && picked.value===KEY[k];
+    if(ok) score++;
+    lines.push((ok?'✓':'✗')+' السؤال '+(k.slice(1))+' — '+TEXT[k]);
+  }
+  document.getElementById('score').textContent=score+' / 6';
+  document.getElementById('review').innerHTML=lines.join('<br>');
+  document.getElementById('result').classList.add('show');
+  document.getElementById('result').scrollIntoView({behavior:'smooth'});
+}
+document.getElementById('examForm').addEventListener('submit',function(e){e.preventDefault();submit();});
+</script>
+</body>
+</html>
