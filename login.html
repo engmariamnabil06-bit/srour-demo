@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>تسجيل الدخول — يلا نفهم math</title>
+<link rel="icon" href="assets/logo.png">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<div class="demo">نسخة تجريبية من <b>إديوكوفا</b> — صفحة نموذجية للأستاذ أحمد سرور، اتعملت لعرض الفكرة ولسه مش منشورة باسمه.</div>
+<div class="auth">
+  <div class="auth-card">
+    <div style="display:flex;align-items:center;gap:10px;margin-bottom:20px">
+      <img src="assets/logo.png" alt="" style="width:44px;height:44px;border-radius:12px">
+      <div><div style="font-weight:900;font-size:15px">يلا نفهم math</div><div style="font-size:11.5px;color:var(--muted)">أ/ أحمد سرور</div></div>
+    </div>
+    <h1>ادخل على حسابك</h1>
+    <p class="sub">حساب واحد يفتح كل الفروع اللي اشتركت فيها.</p>
+    <form onsubmit="event.preventDefault();location.href='course.html'">
+      <div class="field"><label>رقم الموبايل أو الإيميل</label><input type="text" placeholder="01xxxxxxxxx" required></div>
+      <div class="field"><label>كلمة السر</label><input type="password" placeholder="••••••••" required></div>
+      <button class="btn btn-y" type="submit">دخول</button>
+    </form>
+    <div class="auth-alt">معندكش حساب؟ <a href="#">اعمل حساب جديد</a></div>
+    <div style="margin-top:18px;font-size:11.5px;color:var(--muted);text-align:center;line-height:1.8">صفحة نموذجية — مفيش تسجيل حقيقي على النسخة التجريبية.</div>
+  </div>
+</div>
+</body>
+</html>
